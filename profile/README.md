@@ -1,3 +1,4 @@
+<!--
 <p align="center">
   <img src="https://raw.githubusercontent.com/SnapHutaoExtended/Snap.Hutao.Extended/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Assets/Square150x150Logo.scale-150.png" width="112" height="112" alt="胡桃延续版">
 </p>
@@ -44,3 +45,4 @@ SnapHutaoExtended 基于 DGP Studio 的 Snap Hutao 和 SnapHutaoRemasteringProje
 欢迎提交代码、改进翻译或补充使用说明。请从[源码与仓库](https://docs.hutao.dakang233.com/zh/development/repositories)选择项目，向对应仓库的 `main` 分支提交拉取请求。
 
 [贡献指南](https://docs.hutao.dakang233.com/zh/development/contribute) · [构建客户端](https://docs.hutao.dakang233.com/zh/development/build) · [参与翻译](https://docs.hutao.dakang233.com/zh/i18n) · [组织主页源码](https://github.com/SnapHutaoExtended/.github/blob/main/profile/README.md)
+-->
